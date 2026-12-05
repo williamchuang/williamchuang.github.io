@@ -1,0 +1,19 @@
+/* Corpus controls and responsive layout for the shared Ramanujan template. */
+[hidden] { display: none !important; }
+.page-layout { grid-template-columns: 200px minmax(0, 1fr); }
+.page-layout main { min-width: 0; }
+.page-layout.single-column { display: block; }
+.page-section > p, .page-section > h3, .hero-download { margin-bottom: 1rem; }
+.page-section > ol, .page-section > ul, .page-section details ol { padding-left: 1.35rem; margin-bottom: 1rem; }
+.hero-download { margin-top: .9rem; }
+.table-scroll { max-width: 100%; }
+.page-section .ftable th, .page-section .ftable td { overflow-wrap: anywhere; }
+.card .section-title { font-size: 1.4rem; }
+.skip-link { z-index: 101; }
+section[id] { scroll-margin-top: 4.5rem; }
+@media (max-width: 720px) {
+  .page-layout { grid-template-columns: minmax(0, 1fr); padding-top: 2rem; }
+  nav.site-nav { padding-inline: 14px; }
+  .nav-links { gap: .75rem; }
+  .container, .page-layout { padding-inline: 18px; }
+}
