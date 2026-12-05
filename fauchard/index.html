@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Pierre Fauchard’s Work Algorithms — 2-Work Skill Census | William Chuang / Logarchéon</title>
+<meta name="description" content="A census of 2 works by Pierre Fauchard (1679–1761), each tagged with the research skills it uses; the 33 most frequent skills are ranked."/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
+<style>
+:root{--navy:#0a1628;--navy-mid:#0e1f3a;--navy-light:#162d52;--navy-rim:#1e3a64;--gold:#c9a84c;--gold-light:#e2c97e;--gold-dim:#a07d3a;--gold-pale:rgba(201,168,76,.14);--cream:#f5f0e8;--body:#e8e2d8;--muted:#c8c0b0;--faint:#8a8070;--border:rgba(201,168,76,.25);--border-dim:rgba(201,168,76,.11);--green:#4cc9b0;--amber:#e2c97e;--section-gap:4.5rem;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:"Libre Baskerville",Georgia,serif;background:var(--navy);color:var(--cream);line-height:1.72;overflow-x:hidden;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse 900px 600px at 15% 0%,rgba(201,168,76,.07) 0%,transparent 60%),radial-gradient(ellipse 600px 800px at 90% 20%,rgba(201,168,76,.05) 0%,transparent 55%);}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(rgba(201,168,76,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,.025) 1px,transparent 1px);background-size:80px 80px;}
+.wrap{position:relative;z-index:1;}
+h1,h2,h3,h4{font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:-.01em;font-weight:500;color:var(--cream);line-height:1.2;}
+a{color:var(--gold);text-decoration:none;}a:hover{color:var(--gold-light);text-decoration:underline;}
+code{font-family:"DM Mono",monospace;font-size:.82rem;background:var(--navy-mid);padding:.1em .35em;border-radius:3px;color:var(--cream);}
+strong{color:var(--cream);font-weight:700;}.mono{font-family:"DM Mono",monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);}
+nav.site-nav{position:sticky;top:0;z-index:100;background:rgba(10,22,40,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--border-dim);padding:0 28px;}
+.nav-inner{max-width:1060px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:54px;}
+.nav-logo{font-family:"Cormorant Garamond",serif;font-size:1.25rem;font-weight:500;color:var(--gold-light);letter-spacing:.02em;}
+.nav-links{display:flex;gap:1.8rem;list-style:none;}.nav-links a{font-family:"DM Mono",monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);transition:color .2s;}
+.nav-links a:hover{color:var(--gold);text-decoration:none;}
+.container{max-width:1060px;margin:0 auto;padding:0 28px;}
+.page-layout{display:grid;grid-template-columns:200px 1fr;gap:3.5rem;align-items:start;padding:3.5rem 28px 6rem;max-width:1060px;margin:0 auto;}
+@media(max-width:720px){.page-layout{grid-template-columns:1fr;}.toc-sidebar{display:none;}}
+.toc-sidebar{position:sticky;top:74px;border-left:1px solid var(--border);padding-left:1.4rem;}
+.toc-label{font-family:"DM Mono",monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-bottom:1rem;}
+.toc-list{list-style:none;display:flex;flex-direction:column;gap:.2rem;}
+.toc-link{font-family:"DM Mono",monospace;font-size:.7rem;letter-spacing:.04em;color:var(--body);padding:.22rem 0;display:block;border-left:2px solid transparent;margin-left:-1.5rem;padding-left:1.3rem;transition:color .2s,border-color .2s;}
+.toc-link:hover{color:var(--gold);border-color:var(--gold);text-decoration:none;}
+.page-hero{border-bottom:1px solid var(--border-dim);padding:3.5rem 0 2.5rem;}
+.breadcrumb{font-family:"DM Mono",monospace;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-bottom:1.2rem;display:flex;align-items:center;gap:.6rem;}
+.page-hero h1{font-size:clamp(2.1rem,3.8vw,3.4rem);font-weight:300;max-width:24ch;margin-bottom:.9rem;}
+.page-hero h1 em{font-style:italic;color:var(--gold-light);}
+.hero-desc{color:var(--body);font-size:1.05rem;max-width:66ch;line-height:1.75;margin-bottom:1.4rem;}
+.hero-badges{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:.5rem;}
+.hero-badge{font-family:"DM Mono",monospace;font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);border:1px solid var(--border);padding:.28rem .7rem;border-radius:2px;background:var(--gold-pale);}
+.page-section{margin-bottom:var(--section-gap);}
+.section-header{display:flex;align-items:baseline;gap:1.2rem;border-bottom:1px solid var(--border-dim);padding-bottom:.9rem;margin-bottom:2rem;}
+.section-num{font-family:"DM Mono",monospace;font-size:.7rem;letter-spacing:.12em;color:var(--muted);}
+.section-title{font-family:"Cormorant Garamond",serif;font-size:1.65rem;font-weight:400;color:var(--gold-light);}
+.subsection{margin:2rem 0;}.subsection h3{font-size:1.15rem;color:var(--cream);margin-bottom:.9rem;border-left:2px solid var(--gold-dim);padding-left:.85rem;}
+.card{background:rgba(14,31,58,.7);border:1px solid var(--border-dim);border-radius:4px;padding:1.2rem 1.4rem;margin:.9rem 0;transition:border-color .2s;}
+.card:hover{border-color:var(--border);}
+.disclaimer{background:rgba(25,40,80,.6);border:1px solid var(--border-dim);border-left:3px solid var(--gold-dim);border-radius:0 4px 4px 0;padding:.85rem 1.1rem;margin:0 0 1.4rem;font-size:.87rem;color:var(--muted);font-style:italic;}
+.btn{font-family:"DM Mono",monospace;font-size:.66rem;letter-spacing:.07em;text-transform:uppercase;padding:.28rem .72rem;border:1px solid var(--border-dim);border-radius:2px;background:rgba(14,31,58,.6);color:var(--muted);cursor:pointer;transition:all .18s;}
+.btn:hover{border-color:var(--gold-dim);color:var(--body);}.btn.active{background:var(--gold-pale);border-color:var(--gold);color:var(--gold-light);}
+.cat-tabs,.branch-tabs{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:12px;}
+.cat-tab,.branch-tab{font-family:"DM Mono",monospace;font-size:.66rem;letter-spacing:.07em;text-transform:uppercase;padding:.3rem .8rem;border:1px solid var(--border-dim);border-radius:20px;cursor:pointer;background:transparent;color:var(--muted);transition:all .15s;}
+.cat-tab.act,.branch-tab.act{font-weight:500;border-color:var(--gold);color:var(--gold-light);background:var(--gold-pale);}
+.strat-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:1rem;}
+@media(max-width:560px){.strat-grid{grid-template-columns:1fr;}}
+.strat-card{border:1px solid var(--border-dim);border-radius:6px;padding:10px 12px;cursor:pointer;transition:border-width .1s;background:rgba(14,31,58,.55);}
+.strat-card:hover,.strat-card.sel{border-color:var(--gold);}
+.strat-card-name{font-family:"Cormorant Garamond",serif;font-size:.98rem;font-weight:500;line-height:1.35;margin-bottom:5px;color:var(--cream);}
+.strat-card-formula{font-family:"DM Mono",monospace;font-size:.62rem;color:var(--muted);opacity:.85;}
+.prob-badge{border-radius:20px;font-size:.6rem;padding:1px 7px;font-weight:500;display:inline-block;white-space:nowrap;font-family:"DM Mono",monospace;letter-spacing:.06em;color:var(--gold);border:1px solid var(--border);}
+.detail-panel{border:1px solid var(--border);border-radius:4px;padding:1.2rem 1.4rem;background:rgba(14,31,58,.85);margin-top:1rem;display:none;}
+.detail-rank{font-family:"DM Mono",monospace;font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-bottom:.3rem;}
+.detail-pct{font-size:1.6rem;font-weight:500;font-family:"Cormorant Garamond",serif;color:var(--gold-light);}
+.detail-cue{font-style:italic;color:var(--amber);font-size:.88rem;margin:.6rem 0;}
+.formula-block{font-family:"DM Mono",monospace;font-size:.72rem;background:rgba(10,22,40,.8);border:1px solid var(--border-dim);border-radius:3px;padding:.55rem .8rem;margin:.35rem 0;color:var(--body);overflow-x:auto;}
+.chart-wrap{margin:1.2rem 0 .5rem;}
+.table-wrap{overflow-x:auto;margin-bottom:1.5rem;}
+.ftable{width:100%;border-collapse:collapse;font-family:"DM Mono",monospace;font-size:.68rem;min-width:850px;}
+.ftable th{text-align:left;padding:.45rem .55rem;border-bottom:1px solid var(--border);color:var(--gold-dim);letter-spacing:.08em;text-transform:uppercase;font-size:.6rem;white-space:nowrap;}
+.ftable td{padding:.45rem .55rem;border-bottom:1px solid var(--border-dim);color:var(--body);vertical-align:top;line-height:1.65;}
+.ftable tr:hover td{background:rgba(201,168,76,.04);}
+.demo-card{border-left:2px solid var(--gold-dim);background:rgba(14,31,58,.65);padding:.8rem 1rem;margin:.8rem 0;border-radius:0 4px 4px 0;}
+.step{display:flex;gap:1rem;margin:.75rem 0;align-items:start;}
+.step-num{flex-shrink:0;width:26px;height:26px;border-radius:50%;background:var(--gold-pale);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-family:"DM Mono",monospace;font-size:.65rem;color:var(--gold);}
+.step-body{flex:1;font-size:.91rem;color:var(--body);line-height:1.7;}
+.source-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:1.4rem;}@media(max-width:560px){.source-grid{grid-template-columns:1fr;}}
+.MathJax{color:var(--cream)!important;}mjx-container{max-width:100%;overflow-x:auto;color:var(--cream)!important;}
+footer{border-top:1px solid var(--border-dim);padding:2.2rem 28px;font-family:"DM Mono",monospace;font-size:.7rem;letter-spacing:.06em;color:var(--faint);text-align:center;}
+
+.source-note{font-size:.86rem;color:var(--muted);line-height:1.7;margin:0 0 1rem;}
+.source-pill{display:inline-block;font-family:'DM Mono',monospace;font-size:.58rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);border:1px solid var(--border-dim);padding:.08rem .35rem;border-radius:2px;margin:.06rem .15rem .06rem 0;background:rgba(201,168,76,.08)}
+.ftable td:nth-child(3){min-width:260px}.ftable td:nth-child(4){min-width:360px}
+
+
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;}
+.catname{font-family:'Cormorant Garamond',serif;color:var(--gold-light);font-size:1.25rem;margin:1.6rem 0 .6rem;} .catname .mono{font-size:.7rem;color:var(--muted);}
+.skill-card h3{font-size:1.05rem;margin:.3rem 0;color:var(--gold-light);} .skill-card p{font-size:.88rem;line-height:1.65;color:var(--body);}
+.skill-card .cue{font-style:italic;color:var(--amber,#e2c97e);} .skill-card ul.ex{font-size:.8rem;color:var(--muted);padding-left:1.1rem;margin-top:.4rem;}
+.card h3{font-size:1.05rem;margin:.3rem 0;} .card p{font-size:.9rem;line-height:1.7;color:var(--body);}
+.masthead{font-family:'DM Mono',monospace;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:.8rem;}
+.lede{font-size:1.02rem;line-height:1.8;color:var(--body);max-width:72ch;} .abstract dt{color:var(--gold-light);margin-top:.7rem;font-family:'Cormorant Garamond',serif;font-size:1.1rem;} .abstract dd{margin:0 0 .3rem 0;color:var(--body);line-height:1.7;}
+select.skf{background:#0e1f3a;color:#e8e0cc;border:1px solid var(--border);padding:4px 8px;font-family:'DM Mono',monospace;font-size:.75rem;margin-bottom:10px;}
+</style></head><body>
+<nav class="site-nav"><div class="nav-inner"><a class="nav-logo" href="https://logarcheon.com/">Logarchéon</a><ul class="nav-links"><li><a href="https://logarcheon.com/Research/">Research</a></li><li><a href="#ranking">Ranking</a></li><li><a href="#corpus">Corpus</a></li><li><a href="#method">Method</a></li></ul></div></nav>
+<div class="wrap"><div class="container"><div class="page-hero"><div class="breadcrumb"><span>Logarchéon Research</span><span>·</span><span>Dentistry</span></div>
+<h1>Fauchard’s <em>Work Algorithms</em></h1>
+<p class="hero-desc">A census of Pierre Fauchard’s treatise on dentistry and its editions, each tagged with the reusable methods it uses.</p>
+<div class="hero-badges"><span class="hero-badge">2 works</span><span class="hero-badge">1728–1746</span><span class="hero-badge">4 ranked skills</span><span class="hero-badge">1 breakthrough paths</span><span class="hero-badge">1679–1761</span></div></div></div>
+<div class="page-layout"><aside class="toc-sidebar"><div class="toc-label">Contents</div><ul class="toc-list">
+<li><a class="toc-link" href="#abstract">§0 — Abstract and findings</a></li><li><a class="toc-link" href="#ranking">§1 — Top 4 skills</a></li><li><a class="toc-link" href="#skills">§2 — Skill catalogue</a></li><li><a class="toc-link" href="#breakthroughs">§3 — Breakthrough paths</a></li><li><a class="toc-link" href="#corpus">§4 — Corpus of 2 works</a></li><li><a class="toc-link" href="#method">§5 — Method and limits</a></li></ul></aside><main>
+<section id="abstract" class="page-section"><div class="masthead">Dentistry · Skill census · 1728–1746 · Working Draft · December 2026</div>
+<div class="section-header"><span class="section-num">00</span><span class="section-title">Which skills produced the breakthroughs?</span></div>
+<p class="lede">Two questions, answered in order. The first is which research skills recur across the published work of Pierre Fauchard. The second is which of those skills carried the breakthroughs for which the work is remembered.</p>
+<dl class="abstract"><dt>The central question</dt><dd>Which operations let Fauchard turn tooth-drawing into a surgical profession?</dd>
+<dt>The thesis advanced here</dt><dd>Fauchard’s breakthrough comes from systematic exposition, classification of disease and the design of instruments and appliances. Defeasible if exposition, classification and instrument methods do not rank near the top.</dd>
+<dt>How the thesis is tested</dt><dd>Each of 2 works is assigned skills by fixed rules stated in §5 before any counting. The thesis fails if the skills named above do not rank among the most frequent, or if the breakthrough works in §3 do not use them.</dd></dl>
+<h3 style="margin-top:1.2rem;">Summary of findings</h3><ul class="lede">
+<li>The census holds 2 works dated 1728–1746; 2 receive at least one skill by rule or curation, and 0 match no rule and are counted in no bar.</li>
+<li>The three most frequent skills are classification by invariants (100.0%), instrument and apparatus design (100.0%), synthesis and exposition (100.0%).</li>
+<li>In the earliest third of the corpus (to 1728) the leading skills are classification by invariants, instrument and apparatus design, mechanization by algorithm or machine; in the latest third (from 1746) they are classification by invariants, instrument and apparatus design, synthesis and exposition.</li><li>The skill with the longest span is classification by invariants, present from 1728 to 1746.</li><li>Median year of use among the ten most frequent skills: mechanization by algorithm or machine 1728; classification by invariants 1737; instrument and apparatus design 1737; synthesis and exposition 1737.</li><li>Thesis check: synthesis and exposition ranks 3 of 4; classification by invariants ranks 1 of 4; instrument and apparatus design ranks 2 of 4. 3 of 3 named methods fall in the top ten, and 1 of 1 breakthrough work uses at least one of them.</li></ul></section>
+<section id="ranking" class="page-section"><div class="section-header"><span class="section-num">01</span><span class="section-title">The 4 Most Frequent Skills</span></div><p class='disclaimer'>Only 4 skills from the library of 51 occur in this corpus, so all of them are shown.</p>
+<p class="disclaimer">Bar length = number of works in the census that use the skill; one work may use several skills, so the percentages sum to more than 100%. Select a bar to open the skill.</p><svg viewBox="0 0 1000 134" width="100%" role="img" aria-label="Skill frequency ranking" style="display:block;background:#0e1f3a;border:1px solid rgba(201,168,76,.25);border-radius:6px;"><line x1="380" x2="380" y1="14" y2="128" stroke="#c9a84c" stroke-opacity="0.25"/><text x="374" y="11" fill="#8a8070" font-size="9" font-family="DM Mono,monospace">0</text><line x1="620" x2="620" y1="14" y2="128" stroke="#c9a84c" stroke-opacity="0.1"/><text x="614" y="11" fill="#8a8070" font-size="9" font-family="DM Mono,monospace">1</text><line x1="860" x2="860" y1="14" y2="128" stroke="#c9a84c" stroke-opacity="0.1"/><text x="854" y="11" fill="#8a8070" font-size="9" font-family="DM Mono,monospace">2</text><a href="#sk-b3"><text x="8" y="33" fill="#e8e0cc" font-size="11" font-family="DM Mono,monospace"> 1. B3 · Classification by Invariants</text><rect x="380" y="21" width="480.0" height="16" rx="2" fill="#c9a84c"/><text x="868.0" y="33" fill="#e2c97e" font-size="11" font-family="DM Mono,monospace">2 · 100.0%</text></a><a href="#sk-f7"><text x="8" y="59" fill="#e8e0cc" font-size="11" font-family="DM Mono,monospace"> 2. F7 · Instrument and Apparatus Design</text><rect x="380" y="47" width="480.0" height="16" rx="2" fill="#c9a84c"/><text x="868.0" y="59" fill="#e2c97e" font-size="11" font-family="DM Mono,monospace">2 · 100.0%</text></a><a href="#sk-f9"><text x="8" y="85" fill="#e8e0cc" font-size="11" font-family="DM Mono,monospace"> 3. F9 · Synthesis and Exposition</text><rect x="380" y="73" width="480.0" height="16" rx="2" fill="#c9a84c"/><text x="868.0" y="85" fill="#e2c97e" font-size="11" font-family="DM Mono,monospace">2 · 100.0%</text></a><a href="#sk-f6"><text x="8" y="111" fill="#e8e0cc" font-size="11" font-family="DM Mono,monospace"> 4. F6 · Mechanization by Algorithm or Machine</text><rect x="380" y="99" width="240.0" height="16" rx="2" fill="#c9a84c"/><text x="628.0" y="111" fill="#e2c97e" font-size="11" font-family="DM Mono,monospace">1 · 50.0%</text></a></svg></section>
+<section id="skills" class="page-section"><div class="section-header"><span class="section-num">02</span><span class="section-title">Skill Catalogue</span></div>
+<p class="disclaimer">The skills are transferable research methods, grouped in six families. Each opens with the question that calls for it, then states the operation, then lists works that use it (breakthrough works first). The same library of methods is used for every profile, so profiles can be compared.</p><h3 class="catname">B · Structure, Symmetry &amp; Invariants <span class="mono">· 1 skills ranked · used in 100.0% of works</span></h3><div class="skill-grid"><div class="card skill-card" id="sk-b3"><div class="mono">B3 · Rank 1 · 2 · 100.0% of 2 works</div><h3>Classification by Invariants</h3><p class="cue">Into which types does the family of objects fall, and what invariant separates them?</p><p>Sort objects into types by invariants or normal forms, so that each type can be treated once.</p><ul class="ex"><li>1728 — Le Chirurgien Dentiste, ou Traité des dents (2 vols)</li></ul></div></div><h3 class="catname">F · Proof, Formalization &amp; Synthesis <span class="mono">· 3 skills ranked · used in 100.0% of works</span></h3><div class="skill-grid"><div class="card skill-card" id="sk-f7"><div class="mono">F7 · Rank 2 · 2 · 100.0% of 2 works</div><h3>Instrument and Apparatus Design</h3><p class="cue">Can a new device make the quantity observable, measurable or computable?</p><p>Design instruments, detectors, devices or computing hardware that open a new observation or calculation.</p><ul class="ex"><li>1728 — Le Chirurgien Dentiste, ou Traité des dents (2 vols)</li></ul></div><div class="card skill-card" id="sk-f9"><div class="mono">F9 · Rank 3 · 2 · 100.0% of 2 works</div><h3>Synthesis and Exposition</h3><p class="cue">How should the whole subject be organized for others?</p><p>Write treatises, textbooks, surveys and lectures that organize a field.</p><ul class="ex"><li>1728 — Le Chirurgien Dentiste, ou Traité des dents (2 vols)</li></ul></div><div class="card skill-card" id="sk-f6"><div class="mono">F6 · Rank 4 · 1 · 50.0% of 2 works</div><h3>Mechanization by Algorithm or Machine</h3><p class="cue">Can the procedure be carried out by a machine without judgment?</p><p>Turn a method into an explicit algorithm, program or machine.</p><ul class="ex"><li>1728 — Le Chirurgien Dentiste, ou Traité des dents (2 vols)</li></ul></div></div></section>
+<section id="breakthroughs" class="page-section"><div class="section-header"><span class="section-num">03</span><span class="section-title">Breakthrough Paths</span></div>
+<p class="disclaimer">The works below are selected because later literature treats them as the origin of a named method or result. Each carries a curated skill path, read left to right.</p><div class="card"><div class="mono">1728 · Paris: J. Mariette</div><h3>Le Chirurgien Dentiste, ou Traité des dents (2 vols)</h3><p>Collects dental knowledge into a systematic treatise: classifies diseases of the teeth, describes instruments and operations, and designs prostheses and orthodontic appliances.</p><p class="mono">Skill path: Synthesis and Exposition → Classification by Invariants → Instrument and Apparatus Design → Mechanization by Algorithm or Machine</p></div></section>
+<section id="corpus" class="page-section"><div class="section-header"><span class="section-num">04</span><span class="section-title">Corpus — 2 Works</span></div>
+<p class="source-note">Titles are bibliographic records; links resolve through DOI where one exists. The column “rule” states whether skills came from the vocabulary rules or from curation.</p>
+<select class="skf" id="skf" onchange="flt()"><option value="">All skills</option><option value="b3">Classification by Invariants</option><option value="f7">Instrument and Apparatus Design</option><option value="f9">Synthesis and Exposition</option><option value="f6">Mechanization by Algorithm or Machine</option></select>
+<div class="table-wrap"><table class="ftable"><thead><tr><th>Year</th><th>Work</th><th>Skills</th></tr></thead><tbody id="cb"><tr data-sk="f9 b3 f7 f6"><td>1728</td><td>Le Chirurgien Dentiste, ou Traité des dents (2 vols)<div class="mono">Paris: J. Mariette</div></td><td>Synthesis and Exposition · Classification by Invariants · Instrument and Apparatus Design · Mechanization by Algorithm or Machine<div class="mono">curated</div></td></tr><tr data-sk="f7 b3 f9"><td>1746</td><td>Le Chirurgien Dentiste, second edition, revised and enlarged<div class="mono">Paris: P.-J. Mariette</div></td><td>Instrument and Apparatus Design · Classification by Invariants · Synthesis and Exposition<div class="mono">curated</div></td></tr></tbody></table></div></section>
+<section id="method" class="page-section"><div class="section-header"><span class="section-num">05</span><span class="section-title">Method and Limits</span></div>
+<p class="disclaimer">The rules come before the evidence. This section states them; its take-away is that every count on this page can be reproduced from the corpus table.</p>
+<ol class="lede"><li><b>Corpus rule.</b> A curated register of Fauchard’s treatise and its editions; no Crossref records exist.</li>
+<li><b>Exclusion rule.</b> Records are removed when they are reviews of the author’s books written by others, errata and corrections, editorial queries, untitled discussion fragments, or duplicate records of one work. The exclusion patterns are listed below.</li>
+<li><b>Skill rule.</b> A library of 51 transferable research methods in six families (A framing and idealization, B structure and symmetry, C construction and exact solution, D approximation and analysis, E probability and evidence, F proof, formalization and synthesis) is fixed in advance and is the same for every profile. A work receives a method in two ways: its title names the method (for example ‘perturbation’, ‘variational’, ‘bootstrap’), or its title names a subject that a fixed subject-to-method table links to the methods that subject requires (for example ‘stability of’ to linearization and stability analysis). Works treated in §3 receive a curated method path instead.</li>
+<li><b>Ranking rule.</b> A skill’s frequency is the number of works to which it is assigned. The 4 most frequent skills are shown (at most 33); ties are broken alphabetically.</li>
+<li><b>Limit.</b> Title-level rules see what a title announces, not every operation inside a paper; the census measures declared emphasis across a career, and §3 supplies the reading of individual breakthroughs.</li></ol>
+<details><summary class="mono">Exclusion patterns (0)</summary><ul class="mono"></ul></details></section>
+</main></div></div><footer>Fauchard’s Work Algorithms · William Chuang / Logarchéon Inc. 2026 · Corpus: bibliographic records stated in §5</footer>
+<script>function flt(){var v=document.getElementById('skf').value;document.querySelectorAll('#cb tr').forEach(function(r){r.style.display=(!v||(' '+r.dataset.sk+' ').indexOf(' '+v+' ')>=0)?'':'none';});}</script>
+</body></html>
